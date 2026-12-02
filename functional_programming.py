@@ -78,3 +78,30 @@ def show_items(category, *items):
   for item in items:
     print item
 show_items("Electronics", "Laptop", "Smartphone")
+
+
+#decorators
+def greet(name):
+  print("Hey", name)
+
+  def welcome():
+    print("Welcome onboard!")
+
+def order():
+  def prepare():
+    return "Your meal is being prepared!"
+  status = prepare()
+  return status
+
+print(order())
+
+@light_decorator
+def watch_movie:
+  return "Enjoying the movie!"
+
+def light_decorator(func):
+  def wrapper():
+    result = func()
+    print("Turning off the lights...")
+    return result
+  return wrapper
