@@ -1,4 +1,5 @@
 #comment1
+#comment2
 
 products = ["Water", "Chocolate", "Chips", "Soda", "Sandwich"]
 choice_index = int(input())
